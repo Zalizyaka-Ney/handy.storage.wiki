@@ -1,0 +1,1 @@
+Using the **Database#getDatabaseAdapter()** method you can get a **DatabaseAdapter** object - a simple wrapper of **SQLiteDatabase**. It's able to work simultaneously with that **Database** object and allows performing all raw queries to the database.
