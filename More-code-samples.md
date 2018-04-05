@@ -46,5 +46,5 @@
     Map<Long, Book> map = table.map(ID, Long.class).toModel().execute();
     
     // group objects by value of some column
-    Map<String, Book> map = table.map(AUTHOR, String.class).toListOfModels().execute();
+    Map<String, List<Book>> map = table.map(AUTHOR, String.class).toListOfModels().execute();
     
